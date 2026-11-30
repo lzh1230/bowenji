@@ -1,10 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-29T18:58:09.009Z</id>
+    <id>urn:2026-11-30T23:52:31.455Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T18:58:09.009Z</updated>
+    <updated>2026-11-30T23:52:31.455Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
+        <id>6b0d8efba84f8b699f29755c</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/"/>
+        <updated>2026-11-30T14:58:03.000Z</updated>
+        <summary type="html"><![CDATA[Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure]]></summary>
+        <author>
+            <name>Abanoub Kerols</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
+        <id>https://css-tricks.com/?p=395601</id>
+        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
+        <updated>2026-11-30T14:51:09.000Z</updated>
+        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
+CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
+        <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
+        <updated>2026-11-30T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
         <id>https://css-tricks.com/?p=398761</id>
@@ -166,16 +197,6 @@ Andy Clarke answers six questions about Standout Designs for the Web originally 
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial]]></title>
-        <id>6aff718ab7bbd995ee693880</id>
-        <link href="https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/"/>
-        <updated>2026-11-19T22:00:42.000Z</updated>
-        <summary type="html"><![CDATA[Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati]]></summary>
-        <author>
-            <name>Lakshmi Mahabaleshwara</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[scroll-state()]]></title>
         <id>https://css-tricks.com/?page_id=397984</id>
         <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
@@ -304,17 +325,6 @@ RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with 
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Taming Typography: Building a Modern CSS Reset]]></title>
-        <id>https://css-tricks.com/?p=396817</id>
-        <link href="https://css-tricks.com/taming-typography-modern-css-reset/"/>
-        <updated>2026-11-05T14:55:31.000Z</updated>
-        <summary type="html"><![CDATA[Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.
-Taming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Stu Robson</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Making Immersive LLM Chat Experiences More Accessible]]></title>
         <id>https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/</id>
         <link href="https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"/>
@@ -332,16 +342,6 @@ Taming Typography: Building a Modern CSS Reset originally handwritten and publis
         <summary type="html"><![CDATA[Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Gabriel Shoyombo)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Spark Of Color In November’s Gray (2026 Wallpapers Edition)]]></title>
-        <id>https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/</id>
-        <link href="https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/"/>
-        <updated>2026-10-31T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Let’s kick of November with a new collection of desktop wallpapers! Designed by creatives from across the globe, the wallpapers come in a variety of screen resolutions and can be downloaded for free. Enjoy!]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
         </author>
     </entry>
 </feed>
