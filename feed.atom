@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-16T20:07:09.065Z</id>
+    <id>urn:2026-12-17T17:01:09.341Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T20:07:09.065Z</updated>
+    <updated>2026-12-17T17:01:09.341Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Contributor Cohorts]]></title>
+        <id>6b23095a5001b2ba89367ac6</id>
+        <link href="https://www.freecodecamp.org/news/introducing-contributor-cohorts/"/>
+        <updated>2026-12-16T21:57:46.000Z</updated>
+        <summary type="html"><![CDATA[Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi]]></summary>
+        <author>
+            <name>Naomi Carrigan</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What Happens When RSA Encryption Actually Breaks]]></title>
         <id>6b22b92c6568701749794ad4</id>
@@ -192,16 +212,6 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity]]></title>
-        <id>6b185418846a264a743b33c2</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/"/>
-        <updated>2026-12-08T19:01:44.000Z</updated>
-        <summary type="html"><![CDATA[If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui]]></summary>
-        <author>
-            <name>Anna Muzykina</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[What’s !important Newsletter #23]]></title>
         <id>https://css-tricks.com/?post_type=newsletters&amp;p=398903</id>
         <link href="https://css-tricks.com/newsletter/whats-important-23/"/>
@@ -336,16 +346,6 @@ We’re going full 2013-meets-2026 with an art-directed piece that …
 RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meet AI 2027 Conference (Dec 1)]]></title>
-        <id>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</id>
-        <link href="https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"/>
-        <updated>2026-11-17T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Iris Lješnjanin)</name>
         </author>
     </entry>
 </feed>

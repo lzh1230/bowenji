@@ -17,7 +17,7 @@
           "description": "A choose-your-own story that's as personal — or technical — as you want.\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
           "publishedOn": "2026-12-16T15:12:41.000Z",
-          "wordCount": 6018,
+          "wordCount": 6131,
           "title": "Remixable Scrollytelling With Animation Timelines",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
         },
@@ -37,7 +37,7 @@
           "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-random-cache/",
           "publishedOn": "2026-12-14T14:48:55.000Z",
-          "wordCount": 4319,
+          "wordCount": 4323,
           "title": "Clarifying random() Cache",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
         },
@@ -174,6 +174,21 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
+          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedOn": "2026-12-17T08:00:00.000Z",
+          "wordCount": 4582,
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
           "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
           "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
@@ -194,7 +209,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8497,
+          "wordCount": 8504,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -254,7 +269,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4709,
+          "wordCount": 4712,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -262,21 +277,6 @@
             "type": "image/png"
           },
           "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
-          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4669,
-          "title": "Meet AI 2027 Conference (Dec 1)",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
         }
       ]
     },
@@ -286,12 +286,22 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b23095a5001b2ba89367ac6",
+          "author": "Naomi Carrigan",
+          "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
+          "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+          "publishedOn": "2026-12-16T21:57:46.000Z",
+          "wordCount": 2105,
+          "title": "Introducing Contributor Cohorts",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/46898fc4-ff48-4c65-8419-bd226cb8886c.png"
+        },
+        {
           "id": "6b22b92c6568701749794ad4",
           "author": "Beau Carnes",
           "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr",
           "link": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
           "publishedOn": "2026-12-16T16:15:40.000Z",
-          "wordCount": 1579,
+          "wordCount": 1580,
           "title": "What Happens When RSA Encryption Actually Breaks",
           "imageUrl": "https://i.ytimg.com/vi/paUPGVfRgb4/maxresdefault.jpg"
         },
@@ -301,7 +311,7 @@
           "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
           "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
           "publishedOn": "2026-12-15T19:16:43.000Z",
-          "wordCount": 5769,
+          "wordCount": 5780,
           "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
         },
@@ -321,7 +331,7 @@
           "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
           "publishedOn": "2026-12-14T18:33:02.000Z",
-          "wordCount": 6154,
+          "wordCount": 6157,
           "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
         },
@@ -331,7 +341,7 @@
           "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
           "link": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
           "publishedOn": "2026-12-11T17:06:20.000Z",
-          "wordCount": 7831,
+          "wordCount": 7811,
           "title": "Weight Space Programming Explained",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3837a159-94aa-4a72-9d15-7536a3a5a82b.png"
         },
@@ -341,7 +351,7 @@
           "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
           "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
           "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1600,
+          "wordCount": 1612,
           "title": "Build AI Agents from Scratch with JavaScript",
           "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
         },
@@ -351,7 +361,7 @@
           "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
           "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
           "publishedOn": "2026-12-08T19:09:42.000Z",
-          "wordCount": 4577,
+          "wordCount": 4580,
           "title": "How to Manage Context for Long-Running AI Agents",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
         },
@@ -361,7 +371,7 @@
           "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
           "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
           "publishedOn": "2026-12-08T19:08:25.000Z",
-          "wordCount": 4048,
+          "wordCount": 4060,
           "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6bb83ff-f6ac-4d27-a151-88e936fdc7e0.png"
         },
@@ -371,19 +381,9 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5817,
+          "wordCount": 5815,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
-        },
-        {
-          "id": "6b185418846a264a743b33c2",
-          "author": "Anna Muzykina",
-          "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
-          "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
-          "publishedOn": "2026-12-08T19:01:44.000Z",
-          "wordCount": 7263,
-          "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
         }
       ]
     }
