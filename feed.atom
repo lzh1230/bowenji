@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-28T21:18:04.094Z</id>
+    <id>urn:2026-12-29T18:27:59.015Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-28T21:18:04.094Z</updated>
+    <updated>2026-12-29T18:27:59.015Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me]]></title>
+        <id>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</id>
+        <link href="https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"/>
+        <updated>2026-12-29T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Mythili Raju)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[freeCodeCamp's Top Open Source Contributors of 2026]]></title>
         <id>6b2d6b175ae0025b01616f2d</id>
