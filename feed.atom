@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2027-01-01T18:40:55.974Z</id>
+    <id>urn:2027-01-02T17:14:47.644Z</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T18:40:55.974Z</updated>
+    <updated>2027-01-02T17:14:47.644Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -293,17 +293,6 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
 Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Daniel Schwarz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[translate3d()]]></title>
-        <id>https://css-tricks.com/?page_id=394943</id>
-        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
-        <updated>2026-12-03T16:26:16.000Z</updated>
-        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
-translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Gabriel Shoyombo</name>
         </author>
     </entry>
 </feed>
